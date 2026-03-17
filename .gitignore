@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pnp/
+.pnp.js
+
+# Build
+dist/
+out/
+*.dll
+*.pdb
+bin/
+obj/
+.angular/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Env
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads
+backend/EnviroAsk.API/uploads/
+ai-service/data/
